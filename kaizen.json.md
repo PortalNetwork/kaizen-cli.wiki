@@ -1,3 +1,5 @@
+Example of kaizen.json
+
 ```
 {  
    "name":"<Project Name>",

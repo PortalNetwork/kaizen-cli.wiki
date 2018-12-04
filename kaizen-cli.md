@@ -44,3 +44,25 @@ logout ........................ Logout from the KAIZEN Platform
 Plugins
 NKN, Bluzelle, NOIA, Portal
 ```
+
+## Command
+
+Create project
+```
+kaizen create --template <TEMPLATE> --name <NAME>
+```
+
+Install project
+```
+kaizen install --url <GITHUB_PATH>
+```
+
+Deploy project
+```
+kaizen deploy
+```
+
+Info project
+```
+kaizen info
+```

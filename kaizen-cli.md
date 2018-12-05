@@ -18,17 +18,18 @@ create ........................ Create new KAIZEN project
 install ....................... Install a KAIZEN project from GitHub   
 deploy ........................ Deploy a KAIZEN project  
 info .......................... Display information about the project  
-plugin ........................ Plugin management for KAIZEN  
-plugin install ................ Install and add a plugin to your project  
-plugin uninstall .............. Uninstall and remove a plugin from your project  
-plugin list ................... Lists all available plugins  
+plugins ....................... Plugin management for KAIZEN  
+plugins:install ............... Install and add a plugin to your project  
+plugins:uninstall ............. Uninstall and remove a plugin from your project  
+plugins:list .................. Lists all available plugins  
 
 Smart Contract (Alpha)
 * The KAIZEN Smart Contract is currently in experimental alpha.
 
-contracts test ................ Execute smart contract testing scripts
-contracts compile ............. Compile smart contract
-contracts deploy .............. Deploy smart contract
+contracts ..................... Contract management for KAIZEN
+contracts:test ................ Execute smart contract testing scripts
+contracts:compile ............. Compile smart contract
+contracts:deploy .............. Deploy smart contract
 
 Faucet (Alpha)
 * The KAIZEN Faucet is currently in experimental alpha.

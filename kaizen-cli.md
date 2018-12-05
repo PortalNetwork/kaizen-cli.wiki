@@ -27,8 +27,6 @@ Smart Contract (Alpha)
 * The KAIZEN Smart Contract is currently in experimental alpha.
 
 contracts ..................... Contract management for KAIZEN
-contracts:test ................ Execute smart contract testing scripts
-contracts:compile ............. Compile smart contract
 contracts:deploy .............. Deploy smart contract
 
 Faucet (Alpha)

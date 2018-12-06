@@ -22,7 +22,7 @@ plugins ....................... Plugin management for KAIZEN
 plugins install ............... Install and add a plugin to your project  
 plugins uninstall ............. Uninstall and remove a plugin from your project  
 plugins list .................. Lists all available plugins  
-faucet ........................ Get testnet token
+
 
 Smart Contract (Alpha)
 * The KAIZEN Smart Contract is currently in experimental alpha.
@@ -33,9 +33,10 @@ contracts deploy .............. Deploy smart contract
 Blockchain Explorer (Alpha)
 * The KAIZEN Blockchain explorer is currently in experimental alpha.
 
-explore ....................... Blockchain explorer management for KAIZEN
-explore txresult .............. Get transaction result
-explore balance ............... Get account balance
+blockchain ....................... Blockchain explorer management for KAIZEN
+blockchain txresult .............. Get transaction result
+blockchain balance ............... Get account balance
+blockchain faucet ................ Get testnet token
 
 Platform (Alpha)
 * The KAIZEN Platform is currently in experimental alpha.

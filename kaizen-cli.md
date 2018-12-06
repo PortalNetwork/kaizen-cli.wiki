@@ -29,13 +29,13 @@ Smart Contract (Alpha)
 contracts ..................... Contract management for KAIZEN
 contracts deploy .............. Deploy smart contract
 
-Blockchain Explorer (Alpha)
+Blockchain (Alpha)
 * The KAIZEN Blockchain explorer is currently in experimental alpha.
 
-blockchain ....................... Blockchain explorer management for KAIZEN
-blockchain txresult .............. Get transaction result
-blockchain balance ............... Get account balance
-blockchain faucet ................ Get testnet token
+blockchains ................... Blockchain explorer management for KAIZEN
+blockchains txresult .......... Get transaction result
+blockchains balance ........... Get account balance
+blockchains faucet ............ Get testnet token
 
 Platform (Alpha)
 * The KAIZEN Platform is currently in experimental alpha.

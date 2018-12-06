@@ -19,19 +19,19 @@ install ....................... Install a KAIZEN project from GitHub
 deploy ........................ Deploy a KAIZEN project  
 info .......................... Display information about the project  
 plugins ....................... Plugin management for KAIZEN  
-plugins:install ............... Install and add a plugin to your project  
-plugins:uninstall ............. Uninstall and remove a plugin from your project  
-plugins:list .................. Lists all available plugins  
+plugins install ............... Install and add a plugin to your project  
+plugins uninstall ............. Uninstall and remove a plugin from your project  
+plugins list .................. Lists all available plugins  
 faucet ........................ Get testnet token
 
 Smart Contract (Alpha)
 * The KAIZEN Smart Contract is currently in experimental alpha.
 
 contracts ..................... Contract management for KAIZEN
-contracts:deploy .............. Deploy smart contract
+contracts deploy .............. Deploy smart contract
 
-Blockchain (Alpha)
-* The KAIZEN Blockchain is currently in experimental alpha.
+Blockchain Explorer (Alpha)
+* The KAIZEN Blockchain explorer is currently in experimental alpha.
 
 explore ....................... Blockchain explorer management for KAIZEN
 explore txresult .............. Get transaction result

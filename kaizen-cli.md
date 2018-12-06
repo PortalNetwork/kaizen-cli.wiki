@@ -42,6 +42,9 @@ Platform (Alpha)
 
 login ......................... Login or sign up for the KAIZEN Platform
 logout ........................ Logout from the KAIZEN Platform
+instance ...................... Instance management for KAIZEN Platform
+instance deploy ............... Deploy instance on KAIZEN Platform
+instance ssh .................. Using SSH to connect to KAIZEN Platform instance
 
 Plugins
 NKN, Bluzelle, NOIA, Portal

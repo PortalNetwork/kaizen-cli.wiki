@@ -23,7 +23,6 @@ plugins install ............... Install and add a plugin to your project
 plugins uninstall ............. Uninstall and remove a plugin from your project  
 plugins list .................. Lists all available plugins  
 
-
 Smart Contract (Alpha)
 * The KAIZEN Smart Contract is currently in experimental alpha.
 

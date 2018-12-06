@@ -35,13 +35,14 @@ Blockchain (Alpha)
 blockchains ................... Blockchain management for KAIZEN
 blockchains txresult .......... Get transaction result
 blockchains balance ........... Get account balance
+blockchains faucet ............ Get testnet token
 
 Platform (Alpha)
 * The KAIZEN Platform is currently in experimental alpha.
 
 login ......................... Login or sign up for the KAIZEN Platform
 logout ........................ Logout from the KAIZEN Platform
-faucet ........................ Get testnet token
+
 instance ...................... Instance management for KAIZEN Platform
 instance deploy ............... Deploy instance on KAIZEN Platform
 instance ssh .................. Using SSH to connect to KAIZEN Platform instance

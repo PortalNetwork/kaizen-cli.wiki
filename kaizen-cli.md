@@ -30,9 +30,9 @@ contracts ..................... Contract management for KAIZEN
 contracts deploy .............. Deploy smart contract
 
 Blockchain (Alpha)
-* The KAIZEN Blockchain explorer is currently in experimental alpha.
+* The KAIZEN Blockchain is currently in experimental alpha.
 
-blockchains ................... Blockchain explorer management for KAIZEN
+blockchains ................... Blockchain management for KAIZEN
 blockchains txresult .......... Get transaction result
 blockchains balance ........... Get account balance
 blockchains faucet ............ Get testnet token

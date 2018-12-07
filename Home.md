@@ -10,8 +10,5 @@ KAIZEN is an one stop solution for dapp and dweb developer. With KAIZEN, you get
 ## KAIZEN Contract templates
 - [https://github.com/PortalNetwork/kaizen-contracts](https://github.com/PortalNetwork/kaizen-contracts)
 
-## KAIZEN Example
+## KAIZEN Examples
 - [https://github.com/PortalNetwork/kaizen-example](https://github.com/PortalNetwork/kaizen-example)
-
-## KAIZEN Template
-- [https://github.com/PortalNetwork/kaizen-template](https://github.com/PortalNetwork/kaizen-template)
